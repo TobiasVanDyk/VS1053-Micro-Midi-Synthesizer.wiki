@@ -43,6 +43,3 @@ The [VLSI VS1053 DSP](https://www.vlsi.fi/en/products/vs1053.html) is programmed
 [8. Buy VS1053B](https://webstore.vlsi.fi/epages/vlsi.sf/en_GB/?ObjectID=3271321)<br>
 
 
-<p align="left">
-<img src="/vs1053_chip_2.jpg" height="90" /> 
-</p>
